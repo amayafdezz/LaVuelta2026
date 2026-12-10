@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 0 1100 850" width="640" height="494.55">  <line x1="100.0" y1="550" x2="100.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="90.0" y="572" font-family="Arial" font-size="12" style="">0</text>
+  <line x1="196.0" y1="550" x2="196.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="186.0" y="572" font-family="Arial" font-size="12" style="">10</text>
+  <line x1="292.0" y1="550" x2="292.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="282.0" y="572" font-family="Arial" font-size="12" style="">21</text>
+  <line x1="388.0" y1="550" x2="388.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="378.0" y="572" font-family="Arial" font-size="12" style="">31</text>
+  <line x1="484.0" y1="550" x2="484.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="474.0" y="572" font-family="Arial" font-size="12" style="">42</text>
+  <line x1="580.0" y1="550" x2="580.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="570.0" y="572" font-family="Arial" font-size="12" style="">52</text>
+  <line x1="676.0" y1="550" x2="676.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="666.0" y="572" font-family="Arial" font-size="12" style="">63</text>
+  <line x1="772.0" y1="550" x2="772.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="762.0" y="572" font-family="Arial" font-size="12" style="">73</text>
+  <line x1="868.0" y1="550" x2="868.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="858.0" y="572" font-family="Arial" font-size="12" style="">84</text>
+  <line x1="964.0" y1="550" x2="964.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="954.0" y="572" font-family="Arial" font-size="12" style="">94</text>
+  <line x1="1060.0" y1="550" x2="1060.0" y2="555" stroke="black" strokeWidth="1" />
+  <text x="1050.0" y="572" font-family="Arial" font-size="12" style="">105</text>
+  <line x1="100" y1="550.0" x2="1060" y2="550.0" stroke="#cccccc" strokeWidth="1" />
+  <text x="90" y="555.0" font-family="Arial" font-size="12" style="text-anchor:end">1000</text>
+  <line x1="100" y1="393.33333333333337" x2="1060" y2="393.33333333333337" stroke="#cccccc" strokeWidth="1" />
+  <text x="90" y="398.33333333333337" font-family="Arial" font-size="12" style="text-anchor:end">1500</text>
+  <line x1="100" y1="236.66666666666669" x2="1060" y2="236.66666666666669" stroke="#cccccc" strokeWidth="1" />
+  <text x="90" y="241.66666666666669" font-family="Arial" font-size="12" style="text-anchor:end">2000</text>
+  <line x1="100" y1="80.0" x2="1060" y2="80.0" stroke="#cccccc" strokeWidth="1" />
+  <text x="90" y="85.0" font-family="Arial" font-size="12" style="text-anchor:end">2500</text>
+  <text x="535.0" y="835" font-family="Arial" font-size="14" style="">Distancia (km)</text>
+  <text x="25" y="315.0" font-family="Arial" font-size="14" style="writing-mode:vertical-rl">Altitud (m)</text>
+  <polyline points="100.00,545.93 107.74,494.23 132.98,451.93 174.20,384.87 220.92,333.80 278.63,231.97 329.92,108.51 373.89,208.15 440.76,266.75 476.49,330.35 522.29,383.62 565.34,452.24 578.17,476.99 643.21,298.39 656.03,320.33 688.09,414.64 714.66,460.07 726.56,464.15 761.37,384.87 795.27,300.59 820.92,240.11 863.97,299.02 901.53,383.62 954.66,471.67 1016.03,441.27 1043.51,517.73 1060.00,545.93 1060.00,550.00 100.00,550.00 100.00,545.93" stroke="red" strokeWidth="3" fill="#ffcccc" />
+  <circle cx="100.0" cy="545.9266666666666" r="4" fill="red" />
+  <text x="103.0" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 103.0 585)">Salida</text>
+  <circle cx="107.74045801526718" cy="494.2266666666667" r="4" fill="red" />
+  <text x="110.74045801526718" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 110.74045801526718 585)">Punto de paso</text>
+  <circle cx="132.9770992366412" cy="451.9266666666667" r="4" fill="red" />
+  <text x="135.9770992366412" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 135.9770992366412 585)">Encamp</text>
+  <circle cx="174.19847328244276" cy="384.87333333333333" r="4" fill="red" />
+  <text x="177.19847328244276" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 177.19847328244276 585)">Canillo</text>
+  <circle cx="220.91603053435114" cy="333.79999999999995" r="4" fill="red" />
+  <text x="223.91603053435114" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 223.91603053435114 585)">El Tarter</text>
+  <circle cx="278.6259541984733" cy="231.9666666666667" r="4" fill="red" />
+  <text x="281.6259541984733" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 281.6259541984733 585)">Punto de paso</text>
+  <circle cx="329.92366412213744" cy="108.51333333333332" r="4" fill="red" />
+  <text x="332.92366412213744" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 332.92366412213744 585)">Port d'Envalira</text>
+  <circle cx="373.89312977099235" cy="208.1533333333333" r="4" fill="red" />
+  <text x="376.89312977099235" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 376.89312977099235 585)">Pas de la Casa</text>
+  <circle cx="440.76335877862596" cy="266.74666666666667" r="4" fill="red" />
+  <text x="443.76335877862596" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 443.76335877862596 585)">Punto de paso</text>
+  <circle cx="476.48854961832063" cy="330.35333333333335" r="4" fill="red" />
+  <text x="479.48854961832063" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 479.48854961832063 585)">El Tarter</text>
+  <circle cx="522.2900763358779" cy="383.62" r="4" fill="red" />
+  <text x="525.2900763358779" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 525.2900763358779 585)">Punto de paso</text>
+  <circle cx="565.3435114503817" cy="452.24" r="4" fill="red" />
+  <text x="568.3435114503817" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 568.3435114503817 585)">Encamp</text>
+  <circle cx="578.1679389312977" cy="476.99333333333334" r="4" fill="red" />
+  <text x="581.1679389312977" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 581.1679389312977 585)">Punto de paso</text>
+  <circle cx="643.2061068702291" cy="298.3933333333333" r="4" fill="red" />
+  <text x="646.2061068702291" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 646.2061068702291 585)">Collada de Beixalis</text>
+  <circle cx="656.0305343511451" cy="320.32666666666665" r="4" fill="red" />
+  <text x="659.0305343511451" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 659.0305343511451 585)">Punto de paso</text>
+  <circle cx="688.0916030534352" cy="414.64" r="4" fill="red" />
+  <text x="691.0916030534352" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 691.0916030534352 585)">Punto de paso</text>
+  <circle cx="714.6564885496183" cy="460.0733333333333" r="4" fill="red" />
+  <text x="717.6564885496183" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 717.6564885496183 585)">Punto de paso</text>
+  <circle cx="726.5648854961833" cy="464.14666666666665" r="4" fill="red" />
+  <text x="729.5648854961833" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 729.5648854961833 585)">Sprint intermedio de Ordino</text>
+  <circle cx="761.3740458015268" cy="384.87333333333333" r="4" fill="red" />
+  <text x="764.3740458015268" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 764.3740458015268 585)">Punto de paso</text>
+  <circle cx="795.2671755725191" cy="300.5866666666667" r="4" fill="red" />
+  <text x="798.2671755725191" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 798.2671755725191 585)">Punto de paso</text>
+  <circle cx="820.9160305343512" cy="240.11333333333334" r="4" fill="red" />
+  <text x="823.9160305343512" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 823.9160305343512 585)">Coll d'Ordino</text>
+  <circle cx="863.969465648855" cy="299.02" r="4" fill="red" />
+  <text x="866.969465648855" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 866.969465648855 585)">Punto de paso</text>
+  <circle cx="901.5267175572519" cy="383.62" r="4" fill="red" />
+  <text x="904.5267175572519" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 904.5267175572519 585)">Canillo</text>
+  <circle cx="954.6564885496183" cy="471.6666666666667" r="4" fill="red" />
+  <text x="957.6564885496183" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 957.6564885496183 585)">Punto de paso</text>
+  <circle cx="1016.0305343511451" cy="441.2733333333333" r="4" fill="red" />
+  <text x="1019.0305343511451" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 1019.0305343511451 585)">Alto de la Comella</text>
+  <circle cx="1043.5114503816794" cy="517.7266666666667" r="4" fill="red" />
+  <text x="1046.5114503816794" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 1046.5114503816794 585)">Punto de paso</text>
+  <circle cx="1060.0" cy="545.9266666666666" r="4" fill="red" />
+  <text x="1063.0" y="585" font-family="Arial" font-size="10" style="" transform="rotate(90 1063.0 585)">Llegada</text>
+</svg>

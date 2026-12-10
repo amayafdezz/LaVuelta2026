@@ -1,0 +1,145 @@
+/* ***************************************/
+/*             LaVuelta2026              */
+/*          Estilos generales            */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Amaya Fernandez Suarez */
+/*  Correo electrónico (uniovi): UO299862@uniovi.es */
+/*  Grupo de laboratorio:                */
+/* ***************************************/
+/* Gama cromática
+   Color principal #4B1F6F
+     o Contraste de 12.18:1 con color blanco (AAA)
+     o Contraste de 1.72:1 con color negro (no cumple AAA)
+     o Contraste de 1.43:1 con color secundario (no cumple AAA)
+   Color secundario #005A06
+     o Contraste de 8.52:1 con color blanco (AAA)
+     o Contraste de 2.47:1 con color negro (no cumple AAA)
+     o Contraste de 1.43:1 con color principal (no cumple AAA)
+   Color blanco #FFFFFF
+     o Contraste de 21:1 con color negro (AAA)
+   Color negro #000000
+     o Contraste de 21:1 con color blanco (AAA)
+   Solo se usan las combinaciones que cumplen AAA:
+   principal y secundario siempre con blanco.
+*/
+
+/* Especificidad: 010 */
+:root {
+    --color-principal: #4B1F6F;
+    --color-secundario: #005A06;
+    --color-negro: #000000;
+    --color-blanco: #FFFFFF;
+}
+
+/* Especificidad: 001 */
+body {
+    font-family: Verdana, Tahoma, sans-serif;
+    background-color: var(--color-blanco);
+    color: var(--color-negro);
+}
+
+/* Especificidad: 001, 001 */
+header, footer {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+/* Especificidad: 002, 002 */
+/* ADVERTENCIA: color de fondo heredado de header y footer --color-principal.
+    Contraste --color-blanco sobre --color-principal: 12.18:1 (AAA)*/
+header a, footer a {
+    color: var(--color-blanco);
+    text-decoration: none;
+}
+
+/* Especificidad: 012 */
+/* Opción actual del menú: colores invertidos.
+   Contraste --color-principal sobre --color-blanco: 12.18:1 (AAA) */
+nav a[aria-current="page"] {
+    color: var(--color-principal);
+    background-color: var(--color-blanco);
+    font-weight: bold;
+}
+
+/* Especificidad: 001, 001, 001, 001, 001 */
+/* ADVERTENCIA: color de fondo heredado de body --color-blanco.
+   Contraste --color-principal sobre --color-blanco: 12.18:1 (AAA) */
+h2, h3, h4, h5, h6 {
+    color: var(--color-principal);
+}
+
+/* Especificidad: 011 */
+/* Campo de búsqueda: sin borde */
+input[type="search"] {
+    border: none;
+}
+
+/* Especificidad: 003 */
+/* Migas: lista sin números y con letra más pequeña
+   (las migas son el único nav hijo directo del body) */
+body > nav > ol {
+    font-size: 0.8em;
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Especificidad: 004 */
+/* Migas: elementos en horizontal */
+body > nav > ol > li {
+    display: inline;
+}
+
+/* Especificidad: 014 */
+/* Migas: documento actual en negrita */
+body > nav > ol > li:last-child {
+    font-weight: bold;
+}
+
+/* Especificidad: 014, 014 */
+/* Datos personales: nombre y nacionalidad con letra más grande */
+section:has(> picture) > ul > li:first-child,
+section:has(> picture) > ul > li:nth-child(3) {
+    font-size: 1.5em;
+}
+
+/* Especificidad: 014, 014 */
+/* Datos personales: nombre y equipo en negrita */
+section:has(> picture) > ul > li:first-child,
+section:has(> picture) > ul > li:nth-child(4) {
+    font-weight: bold;
+}
+
+/* Especificidad: 001 */
+/* Tabla: bordes unidos en una sola línea */
+table {
+    border-collapse: collapse;
+}
+
+/* Especificidad: 001, 001 */
+/* Celdas: borde con el color principal y espacio interior */
+th, td {
+    border: 1px solid var(--color-principal);
+    padding: 0.3em 0.6em;
+}
+
+/* Especificidad: 002 */
+/* Encabezados de columna: colores de la cabecera del proyecto.
+   Contraste --color-blanco sobre --color-principal: 12.18:1 (AAA) */
+thead th {
+    color: var(--color-blanco);
+    background-color: var(--color-principal);
+}
+
+/* Especificidad: 002 */
+/* Encabezados de fila: alineados a la izquierda, como texto normal */
+tbody th {
+    text-align: left;
+}
+
+/* Especificidad: 002 */
+/* Resultados numéricos alineados a la derecha */
+tbody td {
+    text-align: right;
+}

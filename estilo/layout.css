@@ -1,0 +1,307 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Amaya Fernandez Suarez */
+/*  Correo electrónico (uniovi): uo299862@uniovi.es */
+/*  Grupo de laboratorio:                */
+/* ***************************************/
+
+/* ===== Estructura general ===== */
+
+/* Especificidad: 001 */
+/* Estructura general: cuadrícula con 5 áreas a pantalla completa */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/* Especificidad: 001 */
+/* Cabecera: área del grid general y contenedor flexible.
+   Título a la izquierda y menú a la derecha, centrados en vertical */
+header {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Especificidad: 002 */
+/* Herramientas (Buscador y Admin): área del grid general y contenedor flexible
+   en fila, alineado a la derecha (donde estaba el Buscador) */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    flex-direction: row;
+    justify-self: end;
+}
+
+/* Especificidad: 001 */
+/* Buscador: con borde */
+search {
+    border: 1px solid;
+}
+
+/* Especificidad: 003 */
+/* Migas: el nav que va justo después del bloque de Herramientas, hijo directo del body */
+body > div:has(search) + nav {
+    grid-area: migas;
+    padding: 0 1em;
+}
+
+/* Especificidad: 001 */
+main {
+    grid-area: contenido;
+    padding: 0 1em 1em;
+}
+
+/* Especificidad: 001 */
+/* Pie: área del grid general y contenedor flexible en columna, centrado */
+footer {
+    grid-area: pie;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Especificidad: 001, 001 */
+/* Cabecera y pie: separación interior común (una sola regla para no repetir) */
+header, footer {
+    padding: 0.5em 1em;
+}
+
+/* Especificidad: 002 */
+/* Título principal: sin márgenes por defecto para no agrandar la cabecera */
+header > h1 {
+    margin: 0;
+}
+
+/* Especificidad: 002 */
+/* Botón del menú móvil: oculto en escritorio */
+header > button {
+    display: none;
+}
+
+/* Especificidad: 002 */
+/* Menú: opciones en fila, separadas y que bajan de línea si no caben */
+header > nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+/* Especificidad: 002, 002 */
+/* Pie: márgenes reducidos entre nombre y correo */
+footer > p, footer > address {
+    margin: 0.2em 0;
+}
+
+/* ===== Datos personales (ciclista.html) ===== */
+
+/* :has() consultado en caniuse.com: Baseline, 95.91% de soporte global.
+   Soportado en Chrome/Edge 105+, Safari 15.4+, Firefox 121+, Opera 91+.
+   No soportado en Internet Explorer ni Opera Mini. */
+
+/* Especificidad: 002 */
+/* Datos personales: contenedor flexible */
+section:has(> picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+/* Título en una fila independiente */
+section:has(> picture) > h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+/* Fotografía: primera en la fila (izquierda) */
+section:has(> picture) > picture {
+    order: 1;
+}
+
+/* Especificidad: 003 */
+/* Datos personales: segundos en la fila (derecha), sin viñetas */
+section:has(> picture) > ul {
+    order: 2;
+    list-style: none;
+}
+
+/* ===== Multimedia (ciclista.html) ===== */
+
+/* Especificidad: 002 */
+/* Apartado Multimedia: elementos en una columna */
+section:has(> video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+}
+
+/* ===== Alineación de corredores (equipo.html) ===== */
+
+/* Especificidad: 003 */
+/* Alineación de corredores: cuadrícula de 4 columnas, contenido centrado */
+section:has(> article > img) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 004 */
+/* Título de la alineación: ocupa toda la primera fila */
+section:has(> article > img) > h3 {
+    grid-column: 1 / -1;
+}
+
+
+/* ===== Mapa dinámico (etapa.html) ===== */
+
+/* Especificidad: 003 */
+/* Mapa dinámico: altura definida para que Leaflet pueda dibujar el mapa */
+main > section > div {
+    height: 400px;
+}
+
+
+
+
+/* ===== Adaptabilidad: tabletas (ancho <= 1024px) ===== */
+@media screen and (max-width: 1024px) {
+
+    /* Especificidad: 001, 002 */
+    /* Cabecera y Herramientas: elementos en columna */
+    header, div:has(search) {
+        flex-direction: column;
+    }
+
+    /* Especificidad: 002 */
+    /* Botón del menú móvil: visible y separado del menú */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad display con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 002 */
+    /* Menú: ocupa todo el ancho y reparte las opciones homogéneamente */
+    header > nav {
+        display: none; /*ADVERTENCIA: redefinición de la propiedad display con valor original flex */
+        align-self: stretch;
+        justify-content: space-evenly;
+    }
+
+    /* Especificidad: 011 */
+    /* Menú abierto: visible, opciones en columna con espacio para pulsarlas */
+    nav.abierto {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5em;
+    }
+
+    /* Especificidad: 003 */
+    /* Migas: no se muestran */
+    body > div:has(search) + nav {
+        display: none;
+    }
+
+    /* Especificidad: 003 */
+    /* Alineación de corredores: 2 columnas x 4 filas */
+    section:has(> article > img) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad grid-template-columns con valor original repeat(4, 1fr) */
+    }
+}
+
+/* ===== Formulario de juegos.html ===== */
+
+/* Especificidad: 001 */
+/* Formulario: ancho ajustado al contenido, sin superar la pantalla */
+form {
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Especificidad: 002 */
+/* Fieldset principal: preguntas y respuestas en columna */
+form > fieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5em;
+}
+
+/* Especificidad: 003 */
+/* Grupos de respuesta múltiple: sin borde, opciones en fila bajo su pregunta */
+form > fieldset > fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3em;
+}
+
+/* Especificidad: 002 */
+/* Botón centrado y con el ancho de su texto */
+form button {
+    align-self: center;
+}
+
+/* ===== Adaptabilidad: móviles (ancho <= 768px) ===== */
+@media screen and (max-width: 768px) {
+
+    
+
+    /* Especificidad: 002 */
+    /* Menú: opciones en columna */
+    header > nav {
+        display: none; /*ADVERTENCIA: redefinición de display */
+        flex-direction: column;
+        align-items: center;
+    }
+
+    
+
+    /* Especificidad: 003 */
+    /* Alineación de corredores: 1 columna x 8 filas */
+    section:has(> article > img) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad grid-template-columns con valor original repeat(4, 1fr) */
+    }
+
+    /* Especificidad: 001, 001 */
+    /* Vídeo y audio: nunca más anchos que la pantalla */
+    video, audio {
+        max-width: 100%;
+    }
+
+    
+
+    /* Especificidad: 003 */
+    /* Carrusel: la imagen ocupa todo el ancho de la pantalla */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+        /* Especificidad: 003 */
+    /* Mapa dinámico: ocupa todo el ancho de la pantalla y reduce su altura */
+    main > section > div {
+        width: 100%;
+        height: 300px; /*ADVERTENCIA: redefinición de la propiedad height con valor original 400px */    }
+
+}

@@ -1,0 +1,371 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Salida</name>
+      <description>Inicio de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.521745,42.506150,1013</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Llegada</name>
+      <description>Final de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.521745,42.506150,1013</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Port d'Envalira</name>
+      <description>Puerto de montaña</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.719959,42.540046,2409</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Collada de Beixalis</name>
+      <description>Puerto de montaña</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.547910,42.527751,1803</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Coll d'Ordino</name>
+      <description>Puerto de montaña</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.572304,42.556078,1989</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alto de la Comella</name>
+      <description>Puerto de montaña</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ff00</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.531641,42.500699,1347</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Sprint intermedio de Ordino</name>
+      <description>Sprint intermedio</description>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.5330,42.5560,1274</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.557949,42.520602,1178</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Encamp</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.583578,42.532106,1313</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Canillo</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.597038,42.565766,1527</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Tarter</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.648315,42.580023,1690</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.693847,42.552562,2015</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Pas de la Casa</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.7340,42.5430,2091</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.678686,42.567050,1904</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Tarter</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.652999,42.578039,1701</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.599588,42.566571,1531</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Encamp</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.584852,42.533170,1312</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.570891,42.529737,1233</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.549135,42.538004,1733</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.531176,42.532606,1432</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.523417,42.543791,1287</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.549276,42.557854,1527</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.560816,42.555497,1796</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.596879,42.572485,1801</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Canillo</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.595589,42.566714,1531</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.571980,42.529302,1250</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto de paso</name>
+      <description>Punto de interés de la etapa</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>1.513652,42.497259,1103</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>Recorrido de la etapa</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>1.521745,42.506150,1013 1.557949,42.520602,1178 1.583578,42.532106,1313 1.597038,42.565766,1527 1.648315,42.580023,1690 1.693847,42.552562,2015 1.719959,42.540046,2409 1.7340,42.5430,2091 1.678686,42.567050,1904 1.652999,42.578039,1701 1.599588,42.566571,1531 1.584852,42.533170,1312 1.570891,42.529737,1233 1.547910,42.527751,1803 1.549135,42.538004,1733 1.531176,42.532606,1432 1.523417,42.543791,1287 1.5330,42.5560,1274 1.549276,42.557854,1527 1.560816,42.555497,1796 1.572304,42.556078,1989 1.596879,42.572485,1801 1.595589,42.566714,1531 1.571980,42.529302,1250 1.531641,42.500699,1347 1.513652,42.497259,1103 1.521745,42.506150,1013</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>4</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,97 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Amaya Fernandez Suarez" />
+    <meta name="description" content="Documento ayuda del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/faviconBici.ico" type="image/x-icon"/>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <header>
+        <h1><a href="index.html" title="Página de inicio de LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre los ciclistas de la Vuelta">Ciclista</a>
+            <a href="equipo.html" title="Información sobre los equipos participantes">Equipo</a>
+            <a href="etapa.html" title="Detalles de las etapas de la Vuelta">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de las etapas">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con la Vuelta">Juegos</a>
+            <a href="ayuda.html" title="Ayuda para usar el sitio web" aria-current="page">Ayuda</a>
+        </nav>
+    </header>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa"/></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…"/>
+        </search>
+        <a href="php/admin.php" title="Zona de administración de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16"/>Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a></li>
+            <li aria-hidden="true">&gt;&gt;</li>
+            <li aria-current="page">Ayuda</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Ayuda</h2>
+        <section>
+            <h3>Inicio</h3>
+            <p>Muestra una sección multimedia en la que se ve un carrusel de fotos de la vuelta ciclista 2026. Además, también se incluye un a sección para las noticias sobre la vuelta y sobre el equipo Jayco Alula, al cual pertenece el ciclista Rudy Porter sobre el cual puedes tener información en el apartado ciclista de nuestra página web.</p>
+        </section>
+        <section>
+            <h3>Ciclista</h3>
+            <p>Muestra la información del ciclista Rudy Porter, del Team Jayco AlUla: sus datos personales (nombre, fecha y país de nacimiento, equipo y dorsal), su fotografía, los equipos en los que ha corrido, una tabla con sus resultados de la temporada 2024. Además, también se muestra un vídeo de presentación del equipo y un audio sobre su historia.</p>
+        </section>
+        <section>
+            <h3>Equipo</h3>
+            <p>Muestra al equipo Jayco Alula junto a su código UCI, su país, al director del equipo, su categoría y presenta un enlace a la ficha del equipo en la web oficial de la vuelta. Además, presenta al Team Jayco AlUla con la alineación de corredores: una tarjeta por cada uno de los ocho ciclistas, con su nombre, el dorsal, la fecha de nacimiento y la nacionalidad.</p>
+        </section>
+        <section>
+            <h3>Etapa</h3>
+            <p>Se debe seleccionar un archivo xml y se muestra la información sobre la etapa que contiene. Muestra los datos principales sobre la etapa, las clasificaciones (clasificación de la etapa, clasificación general y la clasificación por equipos), también hay una sección multimedia con imágenes, videos y un podcast sobre la etapa. También se muestra la altimetría y un mapa dinámico de la etapa.</p>
+        </section>
+        <section>
+            <h3>Meteorología</h3>
+            <p>Muestra información sobre Andorra la Vella, la ciudad de salida de la etapa: su nombre y país, el gentilicio, la población y las coordenadas de su punto central. También se muestra el tiempo del día actual de la ciudad de salida de la etapa (Andorra la Vella).</p>
+        </section>
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>Muestra las clasificaciones oficiales de La Vuelta 2026 tras la etapa 4 (Andorra la Vella - Andorra la Vella), indicando en el título el número de la etapa, la salida, la llegada y la fecha. Se presentan tres clasificaciones: la clasificación individual de la etapa, la clasificación general individual (con el tiempo acumulado de todas las etapas, teniendo en cuenta bonificaciones y penalizaciones y sin los corredores que han abandonado) y la clasificación general por equipos (sumando en cada etapa los tres mejores tiempos de cada equipo). Para cada corredor se muestran su posición, dorsal, nombre, país, equipo y tiempo, y para cada equipo su posición, código UCI, nombre y tiempo total. Si todavía no se han cargado los datos en la base de datos, se muestra un aviso indicándolo.</p>
+        </section>
+        <section>
+            <h3>Juegos</h3>
+            <p>En este documento se encuentra el juego "¿Conoces la etapa?", un formulario con preguntas sobre la etapa Andorra la Vella - Andorra la Vella. Hay que indicar el número y la fecha de la etapa, los lugares de salida y llegada, el tipo de etapa, los hitos que tiene, su dificultad, longitud y desnivel, y añadir una breve descripción. Al final se escribe el nombre y se envían las respuestas. Al pulsar el botón "Enviar respuestas", el juego corrige automáticamente las respuestas
+                del formulario y muestra debajo de él un mensaje con tu nombre, el número de preguntas
+                acertadas, la dureza que has asignado a la etapa y la descripción que has escrito.
+                La dureza, la descripción y el nombre no puntúan en el formulario.</p>
+        </section>
+        <section>
+            <h3>Ayuda</h3>
+            <p>Este documento explica cómo utilizar el sitio web LaVuelta2026 y qué información encontrarás en cada una de sus secciones. Aquí podrás consultar de forma sencilla cómo moverte por el menú de navegación y resolver las dudas más habituales sobre ciclistas, equipos, etapas, meteorología, clasificaciones y juegos.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Amaya Fernández Suárez</p>
+        <address>
+            <a href="mailto:UO299862@uniovi.es">UO299862@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

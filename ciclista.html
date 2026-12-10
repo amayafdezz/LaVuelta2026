@@ -1,0 +1,135 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Amaya Fernandez Suarez" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/faviconBici.ico" type="image/x-icon"/>
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <header>
+        <h1><a href="index.html" title="Página de inicio de LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre los ciclistas de la Vuelta" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Información sobre los equipos participantes">Equipo</a>
+            <a href="etapa.html" title="Detalles de las etapas de la Vuelta">Etapa</a>
+            <a href="meteorologia.html" title="Previsión meteorológica de las etapas">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con la Vuelta">Juegos</a>
+            <a href="ayuda.html" title="Ayuda para usar el sitio web">Ayuda</a>
+        </nav>
+    </header>
+    <!-- Herramientas -->
+        <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa"/></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…"/>
+        </search>
+        <a href="php/admin.php" title="Zona de administración de LaVuelta2026"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16"/>Admin</a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página de inicio de LaVuelta2026">Inicio</a></li>
+            <li aria-hidden="true">&gt;&gt;</li>
+            <li aria-current="page">Ciclista</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Rudy Porter</h2>
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Rudy Porter</li>
+                <li>15/12/2000</li>
+                <li>Australia</li>
+                <li>TEAM JAYCO ALULA</li>
+                <li>Dorsal: 157</li>
+            </ul>
+            <picture>
+                <source srcset="multimedia/fotoRudyMovil.png" media="(max-width: 768px)" width="200" height="192" />
+                <source srcset="multimedia/fotoRudyTablet.png" media="(max-width: 1024px)" width="250" height="295" />
+                <img src="multimedia/fotoRudy.png" alt="Fotografía del ciclista" width="300" height="455" />
+            </picture>
+        </section>
+        <section>
+            <h3>Datos equipo</h3>
+            <ol>
+                <li>2026 - 2023: Team Jayco AlUla</li>
+                <li>2022 - 2021: Trinity Racing</li>
+                <li>2020: InForm TM Insight Make</li>
+            </ol>
+        </section>
+        <section>
+            <h3>Temporada 2024</h3>
+            <table>
+                <caption>Resultados de la temporada 2024</caption>
+                <thead>
+                    <tr>
+                        <th id="datos" scope="col">Datos</th>
+                        <th id="resultados" scope="col">Resultados</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th id="carreras" scope="row" headers="datos">Carreras</th>
+                        <td headers="resultados carreras">4</td>
+                    </tr>
+                    <tr>
+                        <th id="victoriasEtapa" scope="row" headers="datos">Victorias de etapa</th>
+                        <td headers="resultados victoriasEtapa">0</td>
+                    </tr>
+                    <tr>
+                        <th id="victoriasGenerales" scope="row" headers="datos">Victorias generales</th>
+                        <td headers="resultados victoriasGenerales">0</td>
+                    </tr>
+                    <tr>
+                        <th id="podios" scope="row" headers="datos">Podios</th>
+                        <td headers="resultados podios">0</td>
+                    </tr>
+                    <tr>
+                        <th id="mejorPuesto" scope="row" headers="datos">Mejor puesto</th>
+                        <td headers="resultados mejorPuesto">12</td>
+                    </tr>
+                    <tr>
+                        <th id="top20" scope="row" headers="datos">Veces en top 20</th>
+                        <td headers="resultados top20">3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/JAY/team-jayco-alula">JAYCO ALULA</a> en la Vuelta Ciclista a España 2026.</p>
+            <video controls poster="multimedia/fotoEquipo.png">
+                <source src="multimedia/presEquipo.webm" type="video/webm"/>
+                <source src="multimedia/presEquipo.mp4" type="video/mp4"/>
+            </video>
+            <audio controls>
+                <source src="multimedia/historiaEquipo.mp3" type="audio/mpeg"/>
+                <source src="multimedia/historiaEquipo.wav" type="audio/wav"/>
+            </audio>
+        </section>
+    </main>
+    <footer>
+        <p>Amaya Fernández Suárez</p>
+        <address>
+            <a href="mailto:UO299862@uniovi.es">UO299862@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

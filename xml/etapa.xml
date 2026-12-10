@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+
+<etapa>
+    <nombreEtapa>Andorra la Vella - Andorra la Vella</nombreEtapa>
+    <numEtapa>4</numEtapa>
+    <longEtapa unidad="km">104.8</longEtapa>
+    <fecha>2026-08-25</fecha>
+    <tiempoGanador>PT2H40M35S</tiempoGanador>
+    <velocMedia unidad="km/h">39.2</velocMedia>
+    <desnivel unidad="m">2953</desnivel>
+    <lugarSalida>Andorra la Vella</lugarSalida>
+    <lugarLlegada>Andorra la Vella</lugarLlegada>
+    <tipoEtapa>montaña</tipoEtapa>
+    <referencias>
+        <referencia>https://www.turismeandorralavella.com/es/</referencia>
+        <referencia>https://lavidanoessolotrabajar.com/pueblos-bonitos-de-andorra/</referencia>
+        <referencia>https://www.viajeroscallejeros.com/lugares-que-ver-en-andorra/</referencia>
+    </referencias>
+    <galeriaFotos>
+        <fotografia nombreArchivo="multimedia/fotoruta.png" descripcion="Foto desniveles ruta"/>
+        <fotografia nombreArchivo="multimedia/fotoganador.png" descripcion="Foto ganador ruta 4"/>
+        <fotografia nombreArchivo="multimedia/fotociclistas.png" descripcion="Foto ciclistas"/>
+    </galeriaFotos>
+    <galeriaVideos>
+        <video nombreArchivo="multimedia/video1.mp4" descripcion="Video 1"/>
+    </galeriaVideos>
+    <galeriaSonidos>
+        <sonido nombreArchivo="multimedia/podcast_etapa4.mp3" descripcion="Podcast sobre la etapa de Andorra"/>
+    </galeriaSonidos>
+    <lugarSalidaCoordenadas>
+        <longitudGeo unidad="grados">1.521745</longitudGeo>
+        <latitudGeo unidad="grados">42.506150</latitudGeo>
+        <altitudGeo unidad="m">1013</altitudGeo>
+    </lugarSalidaCoordenadas>
+    <lugarLlegadaCoordenadas>
+        <longitudGeo unidad="grados">1.521745</longitudGeo>
+        <latitudGeo unidad="grados">42.506150</latitudGeo>
+        <altitudGeo unidad="m">1013</altitudGeo>
+    </lugarLlegadaCoordenadas>
+    <hitos>
+        <puertoMontana categoria="primera">
+            <nombre>Port d'Envalira</nombre>
+            <longitudGeo unidad="grados">1.719959</longitudGeo>
+            <latitudGeo unidad="grados">42.540046</latitudGeo>
+            <altitudGeo unidad="m">2409</altitudGeo>
+            <distancia unidad="km">25.1</distancia>
+        </puertoMontana>
+        <puertoMontana categoria="primera">
+            <nombre>Collada de Beixalis</nombre>
+            <longitudGeo unidad="grados">1.547910</longitudGeo>
+            <latitudGeo unidad="grados">42.527751</latitudGeo>
+            <altitudGeo unidad="m">1803</altitudGeo>
+            <distancia unidad="km">59.3</distancia>
+        </puertoMontana>
+        <puertoMontana categoria="primera">
+            <nombre>Coll d'Ordino</nombre>
+            <longitudGeo unidad="grados">1.572304</longitudGeo>
+            <latitudGeo unidad="grados">42.556078</latitudGeo>
+            <altitudGeo unidad="m">1989</altitudGeo>
+            <distancia unidad="km">78.7</distancia>
+        </puertoMontana>
+        <puertoMontana categoria="tercera">
+            <nombre>Alto de la Comella</nombre>
+            <longitudGeo unidad="grados">1.531641</longitudGeo>
+            <latitudGeo unidad="grados">42.500699</latitudGeo>
+            <altitudGeo unidad="m">1347</altitudGeo>
+            <distancia unidad="km">100</distancia>
+        </puertoMontana>
+        <sprintIntermedio bonificado="no">
+            <nombre>Sprint intermedio de Ordino</nombre>
+            <longitudGeo unidad="grados">1.5330</longitudGeo>
+            <latitudGeo unidad="grados">42.5560</latitudGeo>
+            <altitudGeo unidad="m">1274</altitudGeo>
+            <distancia unidad="km">68.4</distancia>
+        </sprintIntermedio>
+    </hitos>
+    <puntosAnonimos>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.557949</longitudGeo>
+            <latitudGeo unidad="grados">42.520602</latitudGeo>
+            <altitudGeo unidad="m">1178</altitudGeo>
+            <distancia unidad="km">0.845</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Encamp">
+            <longitudGeo unidad="grados">1.583578</longitudGeo>
+            <latitudGeo unidad="grados">42.532106</latitudGeo>
+            <altitudGeo unidad="m">1313</altitudGeo>
+            <distancia unidad="km">3.6</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Canillo">
+            <longitudGeo unidad="grados">1.597038</longitudGeo>
+            <latitudGeo unidad="grados">42.565766</latitudGeo>
+            <altitudGeo unidad="m">1527</altitudGeo>
+            <distancia unidad="km">8.1</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="El Tarter">
+            <longitudGeo unidad="grados">1.648315</longitudGeo>
+            <latitudGeo unidad="grados">42.580023</latitudGeo>
+            <altitudGeo unidad="m">1690</altitudGeo>
+            <distancia unidad="km">13.2</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.693847</longitudGeo>
+            <latitudGeo unidad="grados">42.552562</latitudGeo>
+            <altitudGeo unidad="m">2015</altitudGeo>
+            <distancia unidad="km">19.5</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Pas de la Casa">
+            <longitudGeo unidad="grados">1.7340</longitudGeo>
+            <latitudGeo unidad="grados">42.5430</latitudGeo>
+            <altitudGeo unidad="m">2091</altitudGeo>
+            <distancia unidad="km">29.9</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.678686</longitudGeo>
+            <latitudGeo unidad="grados">42.567050</latitudGeo>
+            <altitudGeo unidad="m">1904</altitudGeo>
+            <distancia unidad="km">37.2</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="El Tarter">
+            <longitudGeo unidad="grados">1.652999</longitudGeo>
+            <latitudGeo unidad="grados">42.578039</latitudGeo>
+            <altitudGeo unidad="m">1701</altitudGeo>
+            <distancia unidad="km">41.1</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.599588</longitudGeo>
+            <latitudGeo unidad="grados">42.566571</latitudGeo>
+            <altitudGeo unidad="m">1531</altitudGeo>
+            <distancia unidad="km">46.1</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Encamp">
+            <longitudGeo unidad="grados">1.584852</longitudGeo>
+            <latitudGeo unidad="grados">42.533170</latitudGeo>
+            <altitudGeo unidad="m">1312</altitudGeo>
+            <distancia unidad="km">50.8</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.570891</longitudGeo>
+            <latitudGeo unidad="grados">42.529737</latitudGeo>
+            <altitudGeo unidad="m">1233</altitudGeo>
+            <distancia unidad="km">52.2</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.549135</longitudGeo>
+            <latitudGeo unidad="grados">42.538004</latitudGeo>
+            <altitudGeo unidad="m">1733</altitudGeo>
+            <distancia unidad="km">60.7</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.531176</longitudGeo>
+            <latitudGeo unidad="grados">42.532606</latitudGeo>
+            <altitudGeo unidad="m">1432</altitudGeo>
+            <distancia unidad="km">64.2</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.523417</longitudGeo>
+            <latitudGeo unidad="grados">42.543791</latitudGeo>
+            <altitudGeo unidad="m">1287</altitudGeo>
+            <distancia unidad="km">67.1</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.549276</longitudGeo>
+            <latitudGeo unidad="grados">42.557854</latitudGeo>
+            <altitudGeo unidad="m">1527</altitudGeo>
+            <distancia unidad="km">72.2</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.560816</longitudGeo>
+            <latitudGeo unidad="grados">42.555497</latitudGeo>
+            <altitudGeo unidad="m">1796</altitudGeo>
+            <distancia unidad="km">75.9</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.596879</longitudGeo>
+            <latitudGeo unidad="grados">42.572485</latitudGeo>
+            <altitudGeo unidad="m">1801</altitudGeo>
+            <distancia unidad="km">83.4</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Canillo">
+            <longitudGeo unidad="grados">1.595589</longitudGeo>
+            <latitudGeo unidad="grados">42.566714</latitudGeo>
+            <altitudGeo unidad="m">1531</altitudGeo>
+            <distancia unidad="km">87.5</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.571980</longitudGeo>
+            <latitudGeo unidad="grados">42.529302</latitudGeo>
+            <altitudGeo unidad="m">1250</altitudGeo>
+            <distancia unidad="km">93.3</distancia>
+        </puntoAnonimo>
+        <puntoAnonimo nombre="Punto de paso">
+            <longitudGeo unidad="grados">1.513652</longitudGeo>
+            <latitudGeo unidad="grados">42.497259</latitudGeo>
+            <altitudGeo unidad="m">1103</altitudGeo>
+            <distancia unidad="km">103.0</distancia>
+        </puntoAnonimo>
+    </puntosAnonimos>
+    <clasificacionEtapa>
+        <corredor posicion="1">
+            <nombre>Tadej Pogacar</nombre>
+            <equipo>UAE Team Emirates - XRG</equipo>
+        </corredor>
+        <corredor posicion="2">
+            <nombre>Jarno Widar</nombre>
+            <equipo>Lotto - Intermarche</equipo>
+            <diferencia>PT2M39S</diferencia>
+        </corredor>
+        <corredor posicion="3">
+            <nombre>Felix Gall</nombre>
+            <equipo>Decathlon CMA CGM</equipo>
+            <diferencia>PT2M39S</diferencia>
+        </corredor>
+    </clasificacionEtapa>
+    <clasificacionGeneral>
+        <corredor posicion="1">
+            <nombre>Tadej Pogacar</nombre>
+            <equipo>UAE Team Emirates - XRG</equipo>
+        </corredor>
+        <corredor posicion="2">
+            <nombre>Primoz Roglic</nombre>
+            <equipo>Red Bull - BORA - hansgrohe</equipo>
+            <diferencia>PT3M21S</diferencia>
+        </corredor>
+        <corredor posicion="3">
+            <nombre>Enric Mas</nombre>
+            <equipo>Movistar Team</equipo>
+            <diferencia>PT3M32S</diferencia>
+        </corredor>
+    </clasificacionGeneral>
+    <clasificacionEquipos>
+        <equipoClasificado posicion="1">
+            <nombre>UAE Team Emirates XRG</nombre>
+        </equipoClasificado>
+        <equipoClasificado posicion="2">
+            <nombre>Decathlon CMA CGM Team</nombre>
+            <diferencia>PT6M20S</diferencia>
+        </equipoClasificado>
+        <equipoClasificado posicion="3">
+            <nombre>Team Visma | Lease a Bike</nombre>
+            <diferencia>PT10M26S</diferencia>
+        </equipoClasificado>
+    </clasificacionEquipos>
+</etapa>

@@ -426,14 +426,8 @@ class Xml2Altimetria(object):
         self.generarSVG()
 
 
-def main():
-    programa = Xml2Altimetria(
-        "etapaEsquema.xml",
-        "altimetria.svg"
-    )
-
+if __name__ == "__main__":
+    programa = Xml2Altimetria("etapaEsquema.xml", "altimetria.svg")
     programa.ejecutar()
 
-
-if __name__ == "__main__":
-    main()    
+    

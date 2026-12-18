@@ -401,10 +401,6 @@ class Xml2kml(object):
         mapa.escribir(self.archivo_kml)
 
 
-def main():
+if __name__ == "__main__":
     programa = Xml2kml("etapaEsquema.xml", "etapa.kml")
     programa.ejecutar()
-
-
-if __name__ == "__main__":
-    main()

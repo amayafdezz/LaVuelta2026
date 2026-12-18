@@ -52,7 +52,7 @@ search {
     border: 1px solid;
 }
 
-/* Especificidad: 003 */
+/* Especificidad: 004 */
 /* Migas: el nav que va justo después del bloque de Herramientas, hijo directo del body */
 body > div:has(search) + nav {
     grid-area: migas;
@@ -186,7 +186,7 @@ main > section > div {
     /* Especificidad: 001, 002 */
     /* Cabecera y Herramientas: elementos en columna */
     header, div:has(search) {
-        flex-direction: column;
+        flex-direction: column;    /*ADVERTENCIA: redefinición de la propiedad flex-direction con valor original row (div:has(search)) */
     }
 
     /* Especificidad: 002 */
@@ -212,7 +212,7 @@ main > section > div {
         gap: 1.5em;
     }
 
-    /* Especificidad: 003 */
+    /* Especificidad: 004 */
     /* Migas: no se muestran */
     body > div:has(search) + nav {
         display: none;
@@ -265,12 +265,17 @@ form button {
 /* ===== Adaptabilidad: móviles (ancho <= 768px) ===== */
 @media screen and (max-width: 768px) {
 
-    
+    /* Especificidad: 002 */
+    /* Botón del menú móvil: visible y separado del menú */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad display con valor original none */
+        margin-bottom: 0.5em;
+    }
 
     /* Especificidad: 002 */
     /* Menú: opciones en columna */
     header > nav {
-        display: none; /*ADVERTENCIA: redefinición de display */
+        display: none;   /*ADVERTENCIA: redefinición de la propiedad display con valor original flex   */
         flex-direction: column;
         align-items: center;
     }
@@ -287,6 +292,13 @@ form button {
     /* Vídeo y audio: nunca más anchos que la pantalla */
     video, audio {
         max-width: 100%;
+    }
+    
+    /* Especificidad: 002 */
+    /* Imágenes de las secciones (fotos y altimetría de etapa.html): nunca más anchas que la pantalla */
+    section > img {
+        max-width: 100%;
+        height: auto;
     }
 
     

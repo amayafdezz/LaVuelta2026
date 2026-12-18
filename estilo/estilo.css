@@ -47,10 +47,8 @@ header, footer {
 }
 
 /* Especificidad: 002, 002 */
-/* ADVERTENCIA: color de fondo heredado de header y footer --color-principal.
-    Contraste --color-blanco sobre --color-principal: 12.18:1 (AAA)*/
 header a, footer a {
-    color: var(--color-blanco);
+    color: var(--color-blanco); /*ADVERTENCIA: color de fondo heredado de header y footer --color-principal. Contraste 12.18:1 (AAA) */
     text-decoration: none;
 }
 
@@ -63,11 +61,16 @@ nav a[aria-current="page"] {
     font-weight: bold;
 }
 
-/* Especificidad: 001, 001, 001, 001, 001 */
-/* ADVERTENCIA: color de fondo heredado de body --color-blanco.
-   Contraste --color-principal sobre --color-blanco: 12.18:1 (AAA) */
-h2, h3, h4, h5, h6 {
-    color: var(--color-principal);
+/* Especificidad: 001, 001, 001, 001 */
+h2, h4, h5, h6 {
+    color: var(--color-principal);   /* ADVERTENCIA: color de fondo heredado de body --color-blanco. Contraste --color-principal sobre --color-blanco: 12.18:1 (AAA) */
+}
+
+
+/* Especificidad: 001 */
+/* Encabezados de sección: color secundario para destacarlos */
+h3 {
+    color: var(--color-secundario); /*ADVERTENCIA: color de fondo heredado de body --color-blanco. Contraste 8.52:1 (AAA) */
 }
 
 /* Especificidad: 011 */

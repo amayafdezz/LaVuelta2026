@@ -77,8 +77,8 @@ h3 {
 /* Campo de búsqueda: sin borde */
 input[type="search"] {
     border: none;
-    font-size: 1.2em;
-    padding: 0.3em;
+    font-size: 1.1em;
+    padding: 0.2em;
 }
 
 /* Especificidad: 003 */

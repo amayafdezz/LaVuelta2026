@@ -194,8 +194,8 @@ main > section > div {
     header > button {
         display: block; /*ADVERTENCIA: redefinición de la propiedad display con valor original none */
         margin-bottom: 0.5em;
-        font-size: 2em;
-        padding: 0.1em 0.5em;
+        font-size: 1.5em;
+        padding: 0.1em 0.4em;
     }
 
     /* Especificidad: 002 */

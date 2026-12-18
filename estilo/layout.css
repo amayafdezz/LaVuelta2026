@@ -4,9 +4,9 @@
 /* ***************************************/
 /*    DATOS ESTUDIANTE                   */
 /* --------------------------------------*/
-/*  Nombre y Apellidos: Amaya Fernandez Suarez */
+/*  Nombre y Apellidos: Amaya Fernández Suárez */
 /*  Correo electrónico (uniovi): uo299862@uniovi.es */
-/*  Grupo de laboratorio:                */
+/*  Grupo de laboratorio: 11               */
 /* ***************************************/
 
 /* ===== Estructura general ===== */
@@ -194,6 +194,8 @@ main > section > div {
     header > button {
         display: block; /*ADVERTENCIA: redefinición de la propiedad display con valor original none */
         margin-bottom: 0.5em;
+        font-size: 2em;
+        padding: 0.1em 0.5em;
     }
 
     /* Especificidad: 002 */

@@ -4,9 +4,9 @@
 /* ***************************************/
 /*    DATOS ESTUDIANTE                   */
 /* --------------------------------------*/
-/*  Nombre y Apellidos: Amaya Fernandez Suarez */
+/*  Nombre y Apellidos: Amaya Fernández Suárez */
 /*  Correo electrónico (uniovi): UO299862@uniovi.es */
-/*  Grupo de laboratorio:                */
+/*  Grupo de laboratorio: 11               */
 /* ***************************************/
 /* Gama cromática
    Color principal #4B1F6F
@@ -77,6 +77,8 @@ h3 {
 /* Campo de búsqueda: sin borde */
 input[type="search"] {
     border: none;
+    font-size: 1.2em;
+    padding: 0.3em;
 }
 
 /* Especificidad: 003 */

@@ -33,13 +33,13 @@ class Formulario {
 
         // Pregunta 3: lugar de salida
         const salida = form.querySelector('select[name="lugarSalida"]').value;
-        if (salida === "Andorra la Vella") {
+        if (salida === "Andorra La Vella") {
             this.puntuacion++;
         }
 
         // Pregunta 4: lugar de llegada
         const llegada = form.querySelector('select[name="lugarLlegada"]').value;
-        if (llegada === "Andorra la Vella") {
+        if (llegada === "Andorra La Vella") {
             this.puntuacion++;
         }
 
